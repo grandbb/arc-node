@@ -779,7 +779,7 @@ mod tests {
     }
 
     impl HostTestEnv<InMemoryDB> {
-        /// Drop the data of transction context.
+        /// Drop the transaction context data.
         fn commit_tx(&mut self) {
             self.host.journal_mut().commit_tx();
         }
